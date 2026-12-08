@@ -1,0 +1,26 @@
+# Dependencies & Build Outputs
+node_modules/
+target/
+.anchor/
+dist/
+build/
+.next/
+.turbo/
+
+# Logs & Environment
+*.log
+.env
+.env.local
+.env.*.local
+
+# Solana Keys (NEVER commit real keypairs!)
+*-keypair.json
+id.json
+wallets/
+
+# Reference upstream clone (tracked independently via git in reference/curriculum)
+reference/curriculum/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
